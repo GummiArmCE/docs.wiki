@@ -6,7 +6,7 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
 
 **Note:** The below steps assume you have the servo motors connected, powered and with controllers launched ok. See steps 1-4 here: https://github.com/GummiArmCE/docs/wiki/Running
 
-1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all antagonist joints to zero equilibrium and zero co-contraction:
+1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all servos for antagonist joints to zero degrees:
 
     `roslaunch gummi_interface configure.launch`
 
@@ -22,7 +22,7 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
 
     * The direction of turning of each tendon wheel, and what side tendon is fed into tendon-wheel. See [overview here](https://github.com/GummiArmCE/docs/wiki/Tendon-pulley-wheels-direction)
     * While holding joint in the approximate zero equilibrium pose, place tendon-wheel on one actuator horn and turn wheel until tendon no longer has any slack, but is not stretched, as shown in the image below. 
-Fix the position by screwing in 1 of the 4 bolts
+Fix the position by screwing in 1 of the 4 bolts.
 
     * Mount the pulley-wheel by screwing the 4 bolts to the actuator's horn. This step might be easier with the tendons off their track as shown in the image below. Repeat the process for the antagonist actuator
 
