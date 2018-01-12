@@ -1,4 +1,4 @@
-1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all antagonist joints to zero equilibrium and zero co-contraction:
+1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all servos for antagonist joints to zero degrees:
 
     `roslaunch gummi_interface configure.launch`
 
