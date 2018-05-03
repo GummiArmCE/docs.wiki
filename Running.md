@@ -51,4 +51,4 @@
 #### 5. Startup HMI node 
 * This node starts up a visual interface for controlling the joint angle (and co-contraction) of each joint, useful for testing the full arm and for recording specific joint poses.
 
-`roslaunch gummi_interface hmi.launch`
+    `roslaunch gummi_interface hmi.launch`
