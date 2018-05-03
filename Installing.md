@@ -1,4 +1,4 @@
-* Clone the basic GummiArm code repositories in the `src` folder in your ROS workspace, e.g.:
+####  Clone the basic GummiArm code repositories in the `src` folder in your ROS workspace, e.g.:
 
     `git clone https://github.com/GummiArmCE/gummi_interface.git`
 
