@@ -21,6 +21,6 @@
 
     * ROS MoveIt!: http://moveit.ros.org/install/
 
-* Build with catkin_make (e.g. from 'GummiArm/orchestration/packages')
+* Build (catkin_make), and remember to source your workspace
 
 * Now checkout the [configuring and testing joints](https://github.com/GummiArmCE/docs/wiki/Configuring-and-testing-joints) page for further instructions
