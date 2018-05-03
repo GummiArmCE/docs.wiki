@@ -43,13 +43,12 @@
 #### 5. Startup GummiArm interface node 
 * The arm will go through a startup sequence, tensioning each tendon, then to resting pose. 
 
-     `roslaunch gummi_interface gummi.launch clone:=tarzan`
+     `roslaunch gummi_interface gummi.launch`
 
-* Note the 'clone' argument used. This will use the configuration files in the respective folder in the 'gummi_interface/config' folder.
 * The arm should now be controllable with joint positions
 * You can also write your own script to do something else with the arm!
 
 #### 5. Startup HMI node 
 * This node starts up a visual interface for controlling the joint angle (and co-contraction) of each joint, useful for testing the full arm and for recording specific joint poses.
 
-`roslaunch gummi_interface hmi.launch clone:=tarzan`
+`roslaunch gummi_interface hmi.launch`
