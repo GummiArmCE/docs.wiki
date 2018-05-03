@@ -1,5 +1,3 @@
-1. TODO: Create a copy of the gummi_base_template etc...
-
 **Warning:** Do not launch the arm for the first time without following the below configuration steps, as each arm will be assembled slightly differently (e.g. different tendon lengths).
 
 2. Configure and test each **direct-drive** joint (upper-arm roll, forearm-roll, and hand typically):
