@@ -8,6 +8,8 @@
 
     `sudo  apt-get install python-wxgtk3.0`
 
+* Install ruamel.yaml: http://yaml.readthedocs.io/en/latest/install.html
+
 * Install ROS dependencies (assuming ROS Kinetic Kame installed):
     * dynamixel_motor: http://wiki.ros.org/dynamixel_motor, e.g.:
 
@@ -18,8 +20,6 @@
     `sudo apt-get install ros-kinetic-spacenav-node`
 
     * ROS MoveIt!: http://moveit.ros.org/install/
-
-* Install ruamel.yaml: http://yaml.readthedocs.io/en/latest/install.html
 
 * Build with catkin_make (e.g. from 'GummiArm/orchestration/packages')
 
