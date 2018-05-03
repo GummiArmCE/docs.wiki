@@ -11,11 +11,11 @@
 * Install ROS dependencies (assuming ROS Kinetic Kame installed):
     * dynamixel_motor: http://wiki.ros.org/dynamixel_motor, e.g.:
 
-    `sudo apt-get install ros-kinetic-dynamixel-motor`
+        `sudo apt-get install ros-kinetic-dynamixel-motor`
 
     * spacenav_node: http://wiki.ros.org/spacenav_node, e.g.:
 
-    `sudo apt-get install ros-kinetic-spacenav-node`
+        `sudo apt-get install ros-kinetic-spacenav-node`
 
     * ROS MoveIt!: http://moveit.ros.org/install/
 
