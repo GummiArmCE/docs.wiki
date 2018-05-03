@@ -19,6 +19,8 @@
 
     * ROS MoveIt!: http://moveit.ros.org/install/
 
+* Install ruamel.yaml: http://yaml.readthedocs.io/en/latest/install.html
+
 * Build with catkin_make (e.g. from 'GummiArm/orchestration/packages')
 
 * Now checkout the [configuring and testing joints](https://github.com/GummiArmCE/docs/wiki/Configuring-and-testing-joints) page for further instructions
