@@ -24,6 +24,7 @@
 * Build and source your workspace (see for bash shell below):
 
     `catkin_make`
+
     `source devel/setup.bash'
 
 * Now checkout the [configuring and testing joints](https://github.com/GummiArmCE/docs/wiki/Configuring-and-testing-joints) page for further instructions
