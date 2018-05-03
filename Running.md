@@ -1,4 +1,4 @@
-###Warning:### Before running the arm the first time make sure you [configure and test joints](https://github.com/GummiArmCE/docs/wiki/Configuring-and-testing-joints).
+***Warning:*** Before running the arm the first time make sure you [configure and test joints](https://github.com/GummiArmCE/docs/wiki/Configuring-and-testing-joints).
 
 #### 1. Pre-tension the tendons
 * Manually rotate actuator pulleys until tendons are resonably tight
