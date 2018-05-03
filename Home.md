@@ -1,4 +1,4 @@
-Welcome to the GummiArm wiki, the organic documentation for the GummiArmCE project.
+This is the GummiArmCE wiki, the organic documentation for the GummiArmCE project.
 
 Let's get [Building](https://github.com/GummiArmCE/docs/wiki/Building).
 
