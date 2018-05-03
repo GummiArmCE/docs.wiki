@@ -48,7 +48,7 @@
 * The arm should now be controllable with joint positions
 * You can also write your own script to do something else with the arm!
 
-#### 5. Startup HMI node 
+#### 6. Startup HMI node 
 * This node starts up a visual interface for controlling the joint angle (and co-contraction) of each joint, useful for testing the full arm and for recording specific joint poses.
 
     `roslaunch gummi_interface hmi.launch`
