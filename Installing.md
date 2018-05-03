@@ -1,8 +1,11 @@
-* Clone the basic GummiArm repositories, e.g.:
+* Clone the basic GummiArm code repositories, e.g.:
 
     `git clone https://github.com/GummiArmCE/gummi_interface.git`
+
     `git clone https://github.com/GummiArmCE/gummi_base_template.git`
+
     `git clone https://github.com/GummiArmCE/gummi_ee_handshake.git`
+
     `git clone https://github.com/GummiArmCE/gummi_moveit.git`
 
 * Install SciPy (needed for arm calibration): https://www.scipy.org/install.html
