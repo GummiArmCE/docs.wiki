@@ -1,12 +1,19 @@
-* Clone the basic GummiArm code repositories in the `src` folder in your ROS workspace, e.g.:
+* We suggest you fork the main code repositories, to simplify maintaining and sharing your changes. This can be done on the GitHub site for each of the repositories:
 
-    `git clone https://github.com/GummiArmCE/gummi_interface.git`
+https://github.com/GummiArmCE/gummi_interface
+https://github.com/GummiArmCE/gummi_base_template
+https://github.com/GummiArmCE/gummi_ee_handshake
+https://github.com/GummiArmCE/gummi_moveit
 
-    `git clone https://github.com/GummiArmCE/gummi_base_template.git`
+* Clone your forks in the `src` folder in your ROS workspace, e.g.:
 
-    `git clone https://github.com/GummiArmCE/gummi_ee_handshake.git`
+    `git clone https://github.com/YOUR_USERNAME_HERE/gummi_interface.git`
 
-    `git clone https://github.com/GummiArmCE/gummi_moveit.git`
+    `git clone https://github.com/YOUR_USERNAME_HERE/gummi_base_template.git`
+
+    `git clone https://github.com/YOUR_USERNAME_HERE/gummi_ee_handshake.git`
+
+    `git clone https://github.com/YOUR_USERNAME_HERE/gummi_moveit.git`
 
 * Install ROS dependencies (assuming ROS Kinetic Kame installed):
     * dynamixel_motor: http://wiki.ros.org/dynamixel_motor, e.g.:
