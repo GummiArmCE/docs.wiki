@@ -1,4 +1,4 @@
-Initial conditions: Unscrew the pulleys so they look as shown in the figure below. 
+Initial conditions: Unscrew and separate the pulleys from the joint actuators in question. 
 
 **Warning:** If this is the first time you start the robot up, please unscrew all pulleys for all antagonist joints before launching the below script.
 
@@ -10,7 +10,7 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
 
 2. All actuation servos for antagonist joints should now be powered, and all servos used as encoders should have torque off (no whining sound when moving arm).
 
-TODO
+3. TODO
 
 [[https://github.com/GummiArmCE/docs/blob/master/images/threading_tendons.JPG|alt=threading tendons]]
 
