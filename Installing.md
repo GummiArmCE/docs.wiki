@@ -1,12 +1,12 @@
 * We suggest you fork the main code repositories, to simplify maintaining and sharing your changes. This can be done on the GitHub site for each of the repositories:
 
-https://github.com/GummiArmCE/gummi_interface
+    https://github.com/GummiArmCE/gummi_interface
 
-https://github.com/GummiArmCE/gummi_base_template
+    https://github.com/GummiArmCE/gummi_base_template
 
-https://github.com/GummiArmCE/gummi_ee_handshake
+    https://github.com/GummiArmCE/gummi_ee_handshake
 
-https://github.com/GummiArmCE/gummi_moveit
+    https://github.com/GummiArmCE/gummi_moveit
 
 * Clone your forks in the `src` folder in your ROS workspace, e.g.:
 
