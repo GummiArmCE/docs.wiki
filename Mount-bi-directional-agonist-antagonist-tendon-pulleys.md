@@ -1,3 +1,15 @@
+Initial conditions: Unscrew the pulleys so they look as shown in the figure below. 
+
+**Warning:** If this is the first time you start the robot up, please unscrew all pulleys for all antagonist joints before launching the below script.
+
+**Note:** The below steps assume you have the servo motors connected, powered and with controllers launched ok. See steps 1-4 here: https://github.com/GummiArmCE/docs/wiki/Running
+
+1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all servos for antagonist joints to zero degrees:
+
+    `roslaunch gummi_interface configure.launch`
+
+2. All actuation servos for antagonist joints should now be powered, and all servos used as encoders should have torque off (no whining sound when moving arm).
+
 TODO
 
 [[https://github.com/GummiArmCE/docs/blob/master/images/threading_tendons.JPG|alt=threading tendons]]
