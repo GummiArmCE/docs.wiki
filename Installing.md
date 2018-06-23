@@ -24,7 +24,6 @@
 
 If your clone does not exist yet, create it by branching both your *base* and end-effector (*ee*), e.g. for Rocky clone:
 
-    `git checkout --track origin/ilmarinen`
     `git branch rocky`
 
 * Install ROS dependencies (assuming ROS Kinetic Kame installed):
