@@ -18,6 +18,10 @@
 
     `git clone https://github.com/YOUR_USERNAME_HERE/gummi_moveit.git`
 
+* **Important:** get your clone-specific configuration for both your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for Ilmarinen clone:
+
+    `git checkout --track origin/ilmarinen`
+
 * Install ROS dependencies (assuming ROS Kinetic Kame installed):
     * dynamixel_motor: http://wiki.ros.org/dynamixel_motor, e.g.:
 
