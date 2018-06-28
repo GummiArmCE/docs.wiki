@@ -36,11 +36,11 @@
 #### 4. Startup Dynamixel manager and controllers
 * Launch Dynamixel manager:
 
-    `roslaunch gummi_dynamixel manager.launch`
+    `roslaunch gummi_base_template manager.launch`
 
 * Launch Dynamixel controllers:
 
-    `roslaunch gummi_dynamixel controllers.launch`
+    `roslaunch gummi_base_template controllers.launch`
 
 #### 5. Startup GummiArm interface node 
 * The arm will go through a startup sequence, tensioning each tendon, then to resting pose. 
