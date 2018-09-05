@@ -10,9 +10,7 @@ Initial conditions: Unscrew and separate the pulleys from the joint actuators in
 
 2. All actuation servos for antagonist joints should now be powered, and all servos used as encoders should have torque off (no whining sound when moving arm).
 
-3. [Here](https://github.com/GummiArmCE/docs/blob/master/instructional%20videos/Demo_BiDirectional_Elbow_ROM.mp4)
-is a video that demonstrates a bidirectional elbow moving through it's full range of motion--note the configuration of the tendons in the spiral pulley.
-4. TODO
+3. TODO
 
 [[https://github.com/GummiArmCE/docs/blob/master/images/threading_tendons.JPG|alt=threading tendons]]
 
