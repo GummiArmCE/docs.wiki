@@ -16,6 +16,8 @@
 
     `git clone https://github.com/YOUR_USERNAME_HERE/gummi_ee_handshake.git`
 
+     **NOTE:** For Popeye end-effector (EE) see: https://github.com/GummiFactory/gummi_ee_popeye
+
     `git clone https://github.com/YOUR_USERNAME_HERE/gummi_moveit.git`
 
 * **Important:** If your clone already exisits get your clone-specific configuration for both your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for Ilmarinen clone:
