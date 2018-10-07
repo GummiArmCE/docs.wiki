@@ -5,6 +5,12 @@
 
 * Now launch the following script to test the closed-loop controller for each antagonist joint. The script will ask you to enter a co-contraction level, then will servo to approx. 10 degrees from the min joint limit and then approx. 10 degrees from the max limit.
 
+* Here is an overview of the control diagram that describes the behaviour of each antagonist joint:
+![Antagonist Joint Control Diagram](https://github.com/GummiArmCE/docs/blob/master/Gummi%20Antagonist%20Joint%20Control%20Diagram.png)
+
+* Each antagonist-joint has a corresponding .yaml file (in the config folder within gummi_base_template package) where the parameters seen in the diagram can be modified if need be, while the user is setting-up the arm.
+
+
 **Warning:** Stay close to the power supply when doing this the first time, so you can quickly shut it down in case of a faulty configuration.
 
 **Warning:** When testing the shoulder_roll joint the arm will make a wide swing with the arm, up over the shoulder. Suggest supporting the arm during the movement, as the elbow and wrist might be in a low co-contraction configuration, and might wobble.
