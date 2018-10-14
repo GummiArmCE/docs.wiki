@@ -11,8 +11,8 @@ Other custom parameters:
 
 * MX servos:
   * Baud: 500000 (should be matched in *manager.launch* file)
-  * Antagonist joints:
+  * Antagonist joint servos (e.g. *biceps* and *triceps*):
     * Multi-turn: Yes
     * Multi-turn offset: 12285
-  * Direct drive joints:
+  * Direct drive joints (*upperarm_roll* and *forearm_roll*):
     * Multi-turn: No
