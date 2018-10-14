@@ -2,7 +2,7 @@ Here are the (typical) custom servo configuration parameters for the arm:
 
 For IDs see below diagram:
 
-
+![Layout and IDs of arm](https://github.com/GummiArmCE/docs/blob/master/last_gummi_layout.jpg)
 
 Other custom parameters:
 
