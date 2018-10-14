@@ -10,7 +10,7 @@ Other custom parameters:
   * Baud: 1000000 (should be matched in *manager.launch* file)
 
 * MX servos:
-  * Baud: 5000000 (should be matched in *manager.launch* file)
+  * Baud: 500000 (should be matched in *manager.launch* file)
   * Antagonist joints:
     * Multi-turn: Yes
     * Multi-turn offset: 12285
