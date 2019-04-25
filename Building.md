@@ -16,8 +16,14 @@ The tendons are made of a rubbery Filaflex 2.85 mm filament from Recreus (La Tor
 
 The Dynamixel servos are controlled using the USB2Dynamixel device, and the corresponding ROS package. See the [Installing](https://github.com/GummiArmCE/docs/wiki/Installing) page for instructions, and the [Citing](https://github.com/GummiArmCE/docs/wiki/Citing) page for providing attribution.
 
-Ready to start? See detailed build instructions <a href="http://htmlpreview.github.com/?https://github.com/mstoelen/GummiArm/blob/master/media/instructions/homepage.html">here</a>.
+**Ready to start?** 
 
+Assembly videos here: 
+* Shoulder Assembly video: https://www.youtube.com/watch?v=PcqR7iYqLGc
+
+* Upper-arm Assembly video: https://www.youtube.com/watch?v=EO77V8xfHZ0&t=167s
+
+Legacy GummiArm, but detailed, build instructions <a href="http://htmlpreview.github.com/?https://github.com/mstoelen/GummiArm/blob/master/media/instructions/homepage.html">here</a>.
 
 
 
