@@ -6,7 +6,7 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
 
 **Note:** The below steps assume you have the servo motors connected, powered and with controllers launched ok. See steps 1-4 here: https://github.com/GummiArmCE/docs/wiki/Running
 
-1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all servos for antagonist joints to zero degrees:
+1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all servos for antagonist joints to zero degrees, and will also turn off torque on the servos acting as encoders:
 
     `roslaunch gummi_interface configure.launch`
 
