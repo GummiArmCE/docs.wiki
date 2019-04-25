@@ -8,7 +8,11 @@ The arm is actuated by Dynamixel servos from Robotis Inc (Irvine, CA, USA), see 
 
 **Important:** In each agonist-antagonist joint there is an AX-12A servo with all its gears taken out that act as the encoder. See tutorial for unmounting/mounting gears <a href="https://www.youtube.com/watch?v=W1sOavdmIus" title="here">here</a>. This cannot be done once the arm is fully built, as the encoders are embedded in the structure of the arm. 
 
-The arm structure is made of PLA plastic, and is printable on hobby-grade 3D printers. See all parts for arm above (v2.2.0). The first prototype was printed on a BQ (Madrid, Spain) Prusa i3 Hephestos printer with 20% infill. The full set of parts is available in the repository as FreeCAD files (.FCStd). You can get FreeCAD here: http://www.freecadweb.org/
+The arm structure is made of PLA plastic, and is printable on hobby-grade 3D printers. See all parts for arm above (v2.2.0). The first prototype was printed on a BQ (Madrid, Spain) Prusa i3 Hephestos printer with 20% infill. The full set of parts for the legacy GummiArm repository is available as FreeCAD files (.FCStd): https://github.com/mstoelen/GummiArm
+
+You can get FreeCAD here: http://www.freecadweb.org/
+
+Modifications to upgrade to the latest GummiArmCE standard can be found in the [printables](https://github.com/GummiArmCE/printables) repository.
 
 ![The GummiArm in assembly](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_in_assembly.jpg)
 
@@ -24,6 +28,5 @@ Assembly videos here:
 * Upper-arm Assembly video: https://www.youtube.com/watch?v=EO77V8xfHZ0&t=167s
 
 Legacy GummiArm, but detailed, build instructions <a href="http://htmlpreview.github.com/?https://github.com/mstoelen/GummiArm/blob/master/media/instructions/homepage.html">here</a>.
-
 
 
