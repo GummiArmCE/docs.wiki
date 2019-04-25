@@ -20,11 +20,11 @@
 
     `git clone https://github.com/YOUR_USERNAME_HERE/gummi_moveit.git`
 
-* **Important:** If your clone already exisits get your clone-specific configuration for both your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for Ilmarinen clone:
+* **Important:** If your clone already exisits get your clone-specific configuration for both your *base* and end-effector (*ee*) by checking out the respective branch, e.g. for 'Ilmarinen' clone:
 
     `git checkout --track origin/ilmarinen`
 
-If your clone does not exist yet, create it by branching both your *base* and end-effector (*ee*), e.g. for Rocky clone:
+If your clone does not exist yet, create it by branching both your *base* and end-effector (*ee*), e.g. for 'Rocky' clone:
 
     `git branch rocky`
 
