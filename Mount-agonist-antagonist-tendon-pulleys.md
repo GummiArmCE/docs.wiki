@@ -1,5 +1,7 @@
-Initial conditions: Unscrew the pulleys so they look as shown in the figure below. 
-**Note:** do not unscrew the centre bolt that holds the pulley together, instead, unscrew the four bolts that attach the pulley to the horn.                             
+0. Initial conditions: Unscrew the pulleys so they look as shown in the figure below. 
+
+**Note:** do not unscrew the centre bolt that holds the pulley together, instead, unscrew the four bolts that attach the pulley to the horn. 
+                            
 [[/images/Mount-agonist-antagonist-pulleys-00.jpg|ALT TEXT]]
 
 **Warning:** If this is the first time you start the robot up, please unscrew all pulleys for all antagonist joints before launching the below script.
@@ -12,11 +14,9 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
 
 2. All actuation servos for antagonist joints should now be powered, and all servos used as encoders should have torque off (no whining sound when moving arm).
 
-3. Now manually move the joints to a relaxed pose with arm hanging straight down, and shoulder yaw centered (imagine relaxing your own arm down the side of your body). This will be defined as our approximate zero equilibrium pose.
+3. Now manually move the joint to a relaxed pose with arm hanging straight down, and shoulder yaw centered (imagine relaxing your own arm down the side of your body). This will be defined as our approximate zero equilibrium pose.
 
 [[/images/Mount-agonist-antagonist-pulleys-01.jpg|ALT TEXT]]
-[[/images/Mount-agonist-antagonist-pulleys-02.jpg|ALT TEXT]]
-[[/images/Mount-agonist-antagonist-pulleys-03.jpg|ALT TEXT]]
 
 4. Mount each pulley-wheel (with tendons attached) to the respective actuators (e.g. biceps and triceps for the elbow antagonist joint), taking into account the following:
 
