@@ -2,4 +2,4 @@ This is the GummiArmCE wiki, the organic documentation for the GummiArmCE projec
 
 Let's get [Building](https://github.com/GummiArmCE/docs/wiki/Building).
 
-![FreeCAD model of the GummiArm](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_170216.jpg)
+![The GummiArm](https://github.com/GummiArmCE/docs/blob/master/GummiArm.jpg)
