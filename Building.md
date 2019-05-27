@@ -23,9 +23,9 @@ The Dynamixel servos are controlled using the USB2Dynamixel device, and the corr
 **Ready to start?** 
 
 Assembly videos here: 
-* Shoulder Assembly video: https://www.youtube.com/watch?v=PcqR7iYqLGc
+* [Shoulder Assembly video](https://www.youtube.com/watch?v=POxcRPdaqok)
 
-* Upper-arm Assembly video: https://www.youtube.com/watch?v=EO77V8xfHZ0&t=167s
+* [Upper-arm Assembly video](https://www.youtube.com/watch?v=erDRKtf27dM)
 
 Detailed legacy GummiArm build instructions, parts/tools needed, costs etc <a href="http://htmlpreview.github.com/?https://github.com/mstoelen/GummiArm/blob/master/media/instructions/homepage.html">here</a>.
 
