@@ -27,6 +27,6 @@ Assembly videos here:
 
 * [Upper-arm Assembly video](https://www.youtube.com/watch?v=erDRKtf27dM)
 
-Detailed legacy GummiArm build instructions, parts/tools needed, costs etc <a href="http://htmlpreview.github.io/?https://github.com/mstoelen/GummiArm/blob/master/media/instructions/homepage.html">here</a>.
+Detailed legacy GummiArm (v1.0) build instructions, parts/tools needed, costs etc <a href="http://htmlpreview.github.io/?https://github.com/mstoelen/GummiArm/blob/master/media/instructions/homepage.html">here</a>.
 
 
